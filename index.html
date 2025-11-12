@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pop-up Example</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <h1>Pop-up Window Demo</h1>
+    <p>Welcome to this small demonstration page! We are currently working with three core technologies: **HTML** for structure, **CSS** for styling, and **JavaScript** for interactivity. This simple page acts as a sandbox for learning how these parts connect.</p>
+
+    <h2>Understanding the Page Structure</h2>
+    
+    <p>The code below defines the structure you see now. Every element is nested inside the `body` tag. Pay close attention to the use of headings (`h1`, `h2`) and paragraphs (`p`) to organize the text.</p>
+
+    <h3>Key Components on this Page:</h3>
+    <ul>
+        <li>A primary heading (`h1`) and secondary headings (`h2`, `h3`).</li>
+        <li>Multiple paragraphs (`p`) providing descriptive text.</li>
+        <li>An unordered list (`ul`) of components.</li>
+        <li>A functional button (`button`) element.</li>
+        <li>A hidden modal/pop-up (`div` with class `modal`).</li>
+    </ul>
+
+    <p>Click the button below to see the modal pop-up in action. This demonstrates how JavaScript modifies the visual state of an element using a click event!</p>
+
+    <button id="openPopupBtn">Show Pop-up</button>
+
+    <div id="myModal" class="modal">
+
+        <div class="modal-content">
+            <span class="close-btn">&times;</span> 
+            <h2>Welcome!</h2>
+            <p>This is a simple pop-up window created with HTML, CSS, and JavaScript.</p>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
